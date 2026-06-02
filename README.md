@@ -42,13 +42,11 @@ As ferramentas escolhidas para este ecossistema refletem tecnologias modernas e 
 
 ## 📸 Demonstração da Interface
 
-*(Adicione aqui os melhores prints ou um GIF do sistema em funcionamento)*
-
-![Dashboard](link-da-imagem)
-![Gestão de Contratos](link-da-imagem)
+<img width="1903" height="926" alt="Image" src="https://github.com/user-attachments/assets/d7f77eab-a5c8-47d7-a950-db58e6035e65" />
+<img width="1916" height="927" alt="Image" src="https://github.com/user-attachments/assets/10623d79-914c-4ddd-97a7-3d20eba72fd8" />
 
 ---
 
 <p align="center">
-  Desenvolvido por <strong>Matheus Francisconi</strong>
+  Desenvolvido por <strong>Matheus Francisconi</strong> e <strong>Guilherme Fitl</strong>
 </p>
